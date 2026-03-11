@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Trade.IntegrationTest/Trade.IntegrationTest.csproj" Id="41a30c5c-9076-480c-9ed3-58103b4dcd56" />
+  <Project Path="Trades.API/Trades.API.csproj" />
+  <Project Path="Trades.Entities/Trades.Entities.csproj" />
+  <Project Path="Trades.Services/Trades.Services.csproj" />
+  <Project Path="Trades.UnitTest/Trades.UnitTest.csproj" Id="a8da4d47-b541-4f45-8868-642ec0aeddbf" />
+</Solution>
